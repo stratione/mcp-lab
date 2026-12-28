@@ -364,7 +364,7 @@ services:
     restart: unless-stopped
 
   bootstrap:
-    image: alpine:3.19
+    image: alpine:3.25
     environment:
       - CONTAINER_ENGINE=${CONTAINER_ENGINE:-docker}
     volumes:
